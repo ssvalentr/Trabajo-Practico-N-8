@@ -6,7 +6,7 @@ Trabajo realizado para la materia **Formación en Ambiente de Trabajo (2026)** �
 
 ## 🔗 Sitio en vivo
 
-👉 **[Ver el portfolio publicado](https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/)**
+👉 **[Ver el portfolio publicado](https://ssvalentr.github.io/Trabajo-Practico-N-8)/**
 
 *(Reemplazar el link de arriba por la URL real de GitHub Pages una vez publicado.)*
 
