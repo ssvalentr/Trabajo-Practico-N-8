@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentín Rodríguez — Portfolio</title>
+<meta name="description" content="Portfolio de Valentín Rodríguez, estudiante de Técnico en Programación. Desarrollo web, bases de datos y diseño de interfaces.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">
+      <span class="nav-logo-bracket">&lt;</span>Valentín<span class="nav-logo-bracket">/&gt;</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#sobre-mi" data-tab="~/sobre-mi">Sobre mí</a>
+      <a href="#habilidades" data-tab="~/habilidades">Habilidades</a>
+      <a href="#proyectos" data-tab="~/proyectos">Proyectos</a>
+      <a href="#contacto" data-tab="~/contacto">Contacto</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="editor-window">
+      <div class="editor-titlebar">
+        <div class="editor-dots"><span></span><span></span><span></span></div>
+        <div class="editor-filename">sobre-mi.js</div>
+      </div>
+      <div class="editor-body">
+<pre><code><span class="c-comment">// perfil.js</span>
+<span class="c-kw">const</span> <span class="c-var">estudiante</span> <span class="c-op">=</span> <span class="c-punct">{</span>
+  <span class="c-key">nombre:</span> <span class="c-str">"Valentín Rodríguez"</span><span class="c-punct">,</span>
+  <span class="c-key">rol:</span> <span class="c-str">"Estudiante de Técnico en Programación"</span><span class="c-punct">,</span>
+  <span class="c-key">curso:</span> <span class="c-str">"7° año — IPET N.º 247"</span><span class="c-punct">,</span>
+  <span class="c-key">ubicacion:</span> <span class="c-str">"Córdoba, Argentina"</span><span class="c-punct">,</span>
+  <span class="c-key">enfoque:</span> <span class="c-punct">[</span><span class="c-str">"desarrollo web"</span><span class="c-punct">,</span> <span class="c-str">"interfaces"</span><span class="c-punct">,</span> <span class="c-str">"bases de datos"</span><span class="c-punct">]</span><span class="c-punct">,</span>
+  <span class="c-key">disponible:</span> <span class="c-bool">true</span>
+<span class="c-punct">}</span><span class="c-punct">;</span>
+</code></pre>
+      </div>
+    </div>
+    <div class="hero-text">
+      <p class="hero-eyebrow">// bienvenido a mi portfolio</p>
+      <h1 class="hero-title">Construyo interfaces<br>que <span class="hl">funcionan de verdad</span>.</h1>
+      <p class="hero-sub">Estudiante de 7° año de Técnico en Programación, enfocado en desarrollo web front-end, diseño de interfaces y modelado de bases de datos. Aprendo rápido, resuelvo problemas con lógica y me tomo en serio cada proyecto, chico o grande.</p>
+      <div class="hero-cta">
+        <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+        <a href="#contacto" class="btn btn-ghost">Contactarme</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <span>scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ===== SOBRE MÍ ===== -->
+<section class="section" id="sobre-mi">
+  <div class="section-inner">
+    <p class="section-tag">01 · ~/sobre-mi</p>
+    <h2 class="section-title">Sobre mí</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Soy estudiante de Técnico en Programación en el <strong>IPET N.º 247</strong>, cursando 7° año. Me interesa el desarrollo web, el diseño de interfaces y la creación de aplicaciones funcionales, y disfruto tanto de escribir código prolijo como de pensar cómo una pantalla debería sentirse para quien la usa.</p>
+        <p>Me destaco por aprender rápido, resolver problemas de forma lógica y trabajar con responsabilidad, tanto en proyectos individuales como en equipo. Mi objetivo a corto plazo es seguir formándome como desarrollador de software, sumar experiencia real y aportar soluciones dentro del sector tecnológico.</p>
+        <p>Fuera del código, me interesan el diseño de interfaces, el desarrollo de videojuegos e historias, la escritura creativa y la tecnología aplicada a IA — intereses que terminan colándose en cómo diseño y pienso mis proyectos.</p>
+      </div>
+      <aside class="about-facts">
+        <div class="fact">
+          <span class="fact-label">Formación</span>
+          <span class="fact-value">IPET N.º 247 — Técnico en Programación (en curso)</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Foco actual</span>
+          <span class="fact-value">Desarrollo Front-End &amp; Bases de Datos</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Metodología</span>
+          <span class="fact-value">Scrum · Trello</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Idiomas</span>
+          <span class="fact-value">Español (nativo) · Inglés (básico/intermedio)</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HABILIDADES ===== -->
+<section class="section section-alt" id="habilidades">
+  <div class="section-inner">
+    <p class="section-tag">02 · ~/habilidades</p>
+    <h2 class="section-title">Stack tecnológico</h2>
+    <p class="section-lead">Herramientas y tecnologías que uso para llevar una idea desde el diseño hasta producción.</p>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3 class="skill-group-title">Front-End</h3>
+        <ul class="skill-list">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>Diseño Responsive</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group-title">Datos &amp; Back-End</h3>
+        <ul class="skill-list">
+          <li>SQL</li>
+          <li>Modelado Entidad-Relación</li>
+          <li>PHP</li>
+          <li>Python</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group-title">Herramientas &amp; flujo de trabajo</h3>
+        <ul class="skill-list">
+          <li>Git &amp; GitHub</li>
+          <li>Visual Studio Code</li>
+          <li>InfinityFree</li>
+          <li>Figma</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group-title">Gestión &amp; equipo</h3>
+        <ul class="skill-list">
+          <li>Scrum</li>
+          <li>Trello</li>
+          <li>Trabajo colaborativo</li>
+          <li>Documentación técnica</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROYECTOS ===== -->
+<section class="section" id="proyectos">
+  <div class="section-inner">
+    <p class="section-tag">03 · ~/proyectos</p>
+    <h2 class="section-title">Proyectos destacados</h2>
+    <p class="section-lead">Dos proyectos que muestran cómo trabajo de punta a punta: desde el análisis de requisitos y el modelado de datos, hasta una interfaz de e-commerce terminada.</p>
+
+    <!-- PROYECTO 1: Web Escolar 2.0 -->
+    <article class="project project-featured">
+      <div class="project-media">
+        <div class="mock-browser">
+          <div class="mock-browser-bar">
+            <div class="mock-browser-dots"><span></span><span></span><span></span></div>
+            <div class="mock-browser-url">figma.com/make/web-escolar-2-0</div>
+          </div>
+          <div class="mock-browser-body mock-schema">
+            <div class="schema-table">
+              <div class="schema-title">alumnos</div>
+              <div class="schema-row">dni <em>PK</em></div>
+              <div class="schema-row">nombre</div>
+              <div class="schema-row">curso</div>
+            </div>
+            <div class="schema-table">
+              <div class="schema-title">notas</div>
+              <div class="schema-row">id <em>PK</em></div>
+              <div class="schema-row">dni <em>FK</em></div>
+              <div class="schema-row">materia</div>
+              <div class="schema-row">calificacion</div>
+            </div>
+            <div class="schema-table">
+              <div class="schema-title">turnos</div>
+              <div class="schema-row">id <em>PK</em></div>
+              <div class="schema-row">dni <em>FK</em></div>
+              <div class="schema-row">horario</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-info">
+        <span class="project-kicker">Backend &amp; Bases de Datos</span>
+        <h3 class="project-title">Web Escolar 2.0</h3>
+        <p class="project-desc">Análisis y especificación de requisitos (ERS) para modernizar la web institucional del IPET N.º 247, junto con el prototipo de interfaz funcional en Figma. El proyecto define un sistema con consulta de notas por DNI, inscripción online, reserva de turnos, chat institucional y descarga de materiales — todo sobre un modelo de datos relacional (alumnos, notas, turnos) pensado para producción.</p>
+        <ul class="project-points">
+          <li>5 requisitos funcionales especificados y validados contra el prototipo</li>
+          <li>Modelo entidad-relación para autenticación, notas y turnos</li>
+          <li>Prototipo interactivo en Figma con flujo de navegación completo</li>
+          <li>Requisitos no funcionales: seguridad, diseño adaptable y disponibilidad</li>
+        </ul>
+        <div class="project-tags">
+          <span>Análisis de requisitos</span>
+          <span>SQL / Modelado E-R</span>
+          <span>Figma</span>
+          <span>UX/UI</span>
+        </div>
+        <div class="project-links">
+          <a href="https://www.figma.com/make/E6jP3YjvAjdyXXdCGTVFYz/P%C3%A1gina-de-inicio-curso-en-l%C3%ADnea?t=EnskaWEcs0KZ7kb0-1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver prototipo en Figma ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROYECTO 2: Página Web Mayorista -->
+    <article class="project project-reverse">
+      <div class="project-media">
+        <div class="mock-browser">
+          <div class="mock-browser-bar">
+            <div class="mock-browser-dots"><span></span><span></span><span></span></div>
+            <div class="mock-browser-url">mayorista.tienda</div>
+          </div>
+          <div class="mock-browser-body mock-shop">
+            <div class="mock-shop-nav">
+              <span>Catálogo</span><span>Ofertas</span><span class="cart-icon">🛒 <em>3</em></span>
+            </div>
+            <div class="mock-shop-grid">
+              <div class="mock-product"></div>
+              <div class="mock-product"></div>
+              <div class="mock-product"></div>
+              <div class="mock-product"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-info">
+        <span class="project-kicker">Front-End &amp; E-commerce</span>
+        <h3 class="project-title">Página Web Mayorista</h3>
+        <p class="project-desc">Plataforma web para una distribuidora mayorista, con catálogo de productos navegable, carrito de compras funcional, panel administrativo para gestión de stock y un diseño completamente responsive pensado para uso en celular y escritorio.</p>
+        <ul class="project-points">
+          <li>Catálogo de productos con filtros y carrito de compras</li>
+          <li>Panel administrativo para carga y gestión de productos</li>
+          <li>Maquetado responsive de punta a punta</li>
+        </ul>
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+    </article>
+
+    <p class="project-note">📌 Este mismo sitio —el portfolio que estás viendo— es también evidencia directa de despliegue en producción vía GitHub Pages, control de versiones con Git/GitHub y diseño responsive.</p>
+  </div>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section class="section section-alt" id="contacto">
+  <div class="section-inner">
+    <p class="section-tag">04 · ~/contacto</p>
+    <h2 class="section-title">Hablemos</h2>
+    <p class="section-lead">¿Tenés una propuesta, una vacante o simplemente querés charlar sobre un proyecto? Escribime.</p>
+
+    <div class="contact-grid">
+      <a href="mailto:valwnrodrizz@gmail.com" class="contact-card">
+        <span class="contact-icon">✉</span>
+        <span class="contact-label">Email</span>
+        <span class="contact-value">valwnrodrizz@gmail.com</span>
+      </a>
+      <a href="tel:+543513163168" class="contact-card">
+        <span class="contact-icon">☎</span>
+        <span class="contact-label">Teléfono</span>
+        <span class="contact-value">351 316-3168</span>
+      </a>
+      <a href="https://github.com/ssvalentr" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <span class="contact-icon">⌥</span>
+        <span class="contact-label">GitHub</span>
+        <span class="contact-value">github.com/ssvalentr</span>
+      </a>
+      <a href="https://instagram.com/sannku04" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <span class="contact-icon">◎</span>
+        <span class="contact-label">Instagram</span>
+        <span class="contact-value">@sannku04</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p>&copy; <span id="year"></span> Valentín Rodríguez — Córdoba, Argentina</p>
+    <p class="footer-sub">Hecho con HTML, CSS y JavaScript · Desplegado en GitHub Pages</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
